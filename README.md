@@ -1,1 +1,1 @@
-# detection-engineering-lab
+# threat-detection-lab
